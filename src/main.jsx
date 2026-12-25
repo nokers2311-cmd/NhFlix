@@ -15,7 +15,7 @@ const movies = [
   { id: 9, title: 'One Piece', year: '2023', age: '12+', duration: '2 saisons', genre: 'Aventure', type: 'Série', rating: '8.3', image: 'https://image.tmdb.org/t/p/w500/cMD9Ygz11zjJzAovURpO75Qg7rT.jpg', description: 'Monkey D. Luffy et son équipage partent à la recherche du légendaire trésor One Piece.' },
   
   { id: 10, title: 'John Wick : Chapitre 4', year: '2023', age: '16+', duration: '2h 49min', genre: 'Action', type: 'Film', rating: '7.7', image: 'https://image.tmdb.org/t/p/w500/vZloFAK7NmvMGKE7anj1QYl9vOe.jpg', description: 'John Wick découvre un moyen de vaincre la Grande Table, mais de nouveaux ennemis se dressent sur sa route.' },
-  { id: 11, title: 'Big Buck Bunny', year: '2008', age: 'Tout public', duration: '10 min', genre: 'Animation', type: 'Film', rating: '—', image: 'https://peach.blender.org/wp-content/uploads/title_anouncement.jpg', description: 'Film de test du lecteur NHFlix. Blender Foundation, CC BY 3.0.', videoUrl: 'https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4' }
+  { id: 11, title: 'Big Buck Bunny', year: '2008', age: 'Tout public', duration: '10 min', genre: 'Animation', type: 'Film', rating: '—', image: 'https://peach.blender.org/wp-content/uploads/title_anouncement.jpg', description: 'Film de test du lecteur NHFlix. Blender Foundation, CC BY 3.0.', videoUrl: 'https://www.w3schools.com/html/mov_bbb.mp4' }
 ];
 
 
