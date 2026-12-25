@@ -1,3 +1,4 @@
+import Admin from './Admin.jsx';
 import React, { useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Search, Play, Plus, Check, ChevronDown, ChevronLeft, ChevronRight, Menu, X, Info, Film, Tv, Sparkles } from 'lucide-react';
@@ -55,4 +56,4 @@ function MovieRow({ row, onSelect, saved, toggleSaved }) {
   return <section className="movie-row"><div className="row-heading"><h2>{row.title}</h2><div className="row-controls"><button onClick={() => setOffset(Math.max(0, offset - 1))} aria-label="Défiler à gauche"><ChevronLeft size={18}/></button><button onClick={() => setOffset(Math.min(Math.max(0, items.length - 3), offset + 1))} aria-label="Défiler à droite"><ChevronRight size={18}/></button></div></div><div className="poster-track">{items.slice(offset).map(m => <article className="poster-card" key={m.id}><button className="poster" onClick={() => onSelect(m)} style={{backgroundImage:`url(${m.image})`}} aria-label={`Voir ${m.title}`}><span className="poster-rating">★ {m.rating}</span><span className="poster-play"><Play fill="currentColor" size={19}/></span></button><div className="poster-info"><div><h3>{m.title}</h3><p>{m.year} <span>·</span> {m.genre}</p></div><button className="save-btn" onClick={() => toggleSaved(m.id)} aria-label="Ajouter à ma liste">{saved.includes(m.id) ? <Check size={17}/> : <Plus size={17}/>}</button></div></article>)}</div></section>;
 }
 
-createRoot(document.getElementById('root')).render(<App/>);
+createRoot(document.getElementById('root')).render(window.location.pathname === '/admin' ? <Admin /> : <App />);
